@@ -37,7 +37,7 @@ nav img{
 }
 .text-box{
     width: 90%;
-    color: #fff;
+    color: #000000;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -46,25 +46,27 @@ nav img{
 }
 .text-box h1{
     font-size: 75px;
+    color: rgb(250, 245, 245);
 }
 .text-box p{
     margin: 10px 0 40px;
-    color: #fff;
+    color: #f6ecec;
     font-size: 20px;
 }
 .her-btn{
     display: inline-block;
     text-decoration: none;
-    color: #fff;
-    border: 1px solid #fff;
+    color: #faeeee;
+    border: 1px solid #ffffff;
     padding: 12px 30px;
     background: transparent;
     position: relative;
     cursor: pointer;
+    font-size: larger;
 }
 .her-btn:hover{
-    border: 1px solid aqua;
-    background-color: rgb(7, 243, 243);
+    border: 1px solid rgb(0, 255, 255);
+    background-color: rgb(0, 255, 255);
     transition: 1s;
 }
 .courses{
@@ -76,10 +78,11 @@ nav img{
 h1{
     font-size: 36px;
     font-weight: 600;
+    padding-top: 20px;
 }
 p{
     color: #777;
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 300px;
     padding: 10px;
     line-height: 22px;
@@ -88,4 +91,16 @@ p{
     margin-top: 5%;
     display: flex;
     justify-content: space-between;
+}
+.course-col{
+    flex-basis:31% ;
+    background: #e7d8db;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    padding: 20px 0 12px;
+
+}
+.course-col:hover{
+    box-shadow:  4px 4px 4px 4px rgb(107, 102, 102);
+
 }
